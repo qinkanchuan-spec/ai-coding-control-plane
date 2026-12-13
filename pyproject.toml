@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-coding-control-plane"
+version = "0.1.0"
+description = "Write-domain leases, central migration numbering and fail-closed gates for multi-machine, multi-agent AI coding — from Guzu Smart Manufacturing production"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["control_plane*"]
